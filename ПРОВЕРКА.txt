@@ -1,0 +1,3 @@
+Проверены чтение исходных CSV, запуск Python, наличие результатов, контрольные числа.
+Заказы: 136006; транзакции: 124863; подписки: 69968.
+Аномалии: {'paid_without_transaction': 256, 'paid_without_subscription': 3, 'pending_with_subscription': 1, 'multiple_subscription_orders': 6, 'multiple_transaction_orders': 0, 'failed_with_subscription': 0, 'paid_with_latest_noncompleted_transaction': 0, 'failed_with_latest_completed_transaction': 0}

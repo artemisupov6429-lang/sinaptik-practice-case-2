@@ -1,0 +1,9 @@
+﻿Проверка,Количество
+paid_without_transaction,256
+paid_without_subscription,3
+pending_with_subscription,1
+multiple_subscription_orders,6
+multiple_transaction_orders,0
+failed_with_subscription,0
+paid_with_latest_noncompleted_transaction,0
+failed_with_latest_completed_transaction,0
