@@ -1,0 +1,1 @@
+# sinaptik-practice-case-2
